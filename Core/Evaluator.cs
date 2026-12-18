@@ -9,6 +9,11 @@ public class Evaluator
             return "Fizz";
         }
 
+        if (number == 5)
+        {
+            return "Buzz";
+        }
+
         return number.ToString();
     }
 }
