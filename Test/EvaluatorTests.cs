@@ -1,10 +1,17 @@
-﻿namespace Test;
+﻿namespace FizzBuzz.Test;
 
 [TestClass]
-public sealed class Test1
+public sealed class EvaluatorTests
 {
     [TestMethod]
-    public void TestMethod1()
+    public void NeitherDivisibleByThreeNorFive_ReturnsNumber()
     {
+        // arrange
+
+        // act
+        var result = FizzBuzz.Core.Evaluator.Evaluate(1);
+
+        // assert
+        Assert.AreEqual("1", result);
     }
 }
