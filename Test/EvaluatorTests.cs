@@ -4,14 +4,15 @@
 public sealed class EvaluatorTests
 {
     [TestMethod]
-    public void NeitherDivisibleByThreeNorFive_ReturnsNumber()
+    [DataRow(1)]
+    public void NeitherDivisibleByThreeNorFive_ReturnsNumber(int number)
     {
         // arrange
 
         // act
-        var result = FizzBuzz.Core.Evaluator.Evaluate(1);
+        var result = FizzBuzz.Core.Evaluator.Evaluate(number);
 
         // assert
-        Assert.AreEqual("1", result);
+        Assert.AreEqual(number.ToString(), result);
     }
 }
